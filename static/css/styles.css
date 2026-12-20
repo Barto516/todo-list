@@ -1,0 +1,23 @@
+a:not(.btn) {
+  text-decoration: none;
+}
+
+.sidebar .list-group-item {
+  color: #0d6efd;
+}
+
+.status-done {
+  color: #198754;
+}
+
+.status-not-done {
+  color: #dc3545;
+}
+
+.deadline {
+  color: #842029;
+}
+
+.form-narrow {
+  max-width: 40rem;
+}
